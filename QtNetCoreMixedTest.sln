@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "QtNetCoreMixedTest", "QtNetCoreMixedTest\QtNetCoreMixedTest.vcxproj", "{55AE9F81-723E-4B24-884C-A4B7630A1CC4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MainWindowWrapper", "MainWindowWrapper\MainWindowWrapper.vcxproj", "{1AAAFC6E-86B3-4817-B04C-916E539B4971}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55AE9F81-723E-4B24-884C-A4B7630A1CC4}.Debug|x64.ActiveCfg = Debug|x64
+		{55AE9F81-723E-4B24-884C-A4B7630A1CC4}.Debug|x64.Build.0 = Debug|x64
+		{55AE9F81-723E-4B24-884C-A4B7630A1CC4}.Release|x64.ActiveCfg = Release|x64
+		{55AE9F81-723E-4B24-884C-A4B7630A1CC4}.Release|x64.Build.0 = Release|x64
+		{1AAAFC6E-86B3-4817-B04C-916E539B4971}.Debug|x64.ActiveCfg = Debug|x64
+		{1AAAFC6E-86B3-4817-B04C-916E539B4971}.Debug|x64.Build.0 = Debug|x64
+		{1AAAFC6E-86B3-4817-B04C-916E539B4971}.Release|x64.ActiveCfg = Release|x64
+		{1AAAFC6E-86B3-4817-B04C-916E539B4971}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61C0DF56-D220-4B39-A5A2-31F0E1A4D321}
+	EndGlobalSection
+EndGlobal
